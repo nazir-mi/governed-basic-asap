@@ -10,10 +10,15 @@ The framework separates finding a poorly performing subgroup from deciding wheth
 
 Evaluation covers logistic regression, Random Forest, XGBoost and LightGBM, with global performance, slice-level performance, tail loss and calibration reported separately. The study includes internal evaluation and external validation using RIPAS and NHAMCS cohorts. Targeted weighting is evaluated as a redistribution of predictive utility; improvement in every model or metric is not assumed.
 
+## Revised analyses
+
+Start with the [R1 analysis guide](R1/README.md) and [table and figure map](R1/OUTPUT_MAP.csv). The [registry results](R1/Aggregates/Registry/) distinguish rules with two and three missing vital fields. The [grouped validation](R1/Aggregates/Nested/) repeats discovery within training folds. Weighting increased sensitivity across all four model families, with lower overall precision–recall area. The [fixed-registry comparison](R1/Aggregates/Robust/) evaluates a separate question about subgroup performance and tail loss.
+
 ## Repository contents
 
 | Directory | Contents |
 | --- | --- |
+| `R1/` | Revised methods, analysis code, figure scripts and aggregate results |
 | `Code/` | Analysis, comparator, repair and validation scripts |
 | `basic_slice_prem/Notebooks/` | Notebooks for preprocessing, discovery and governance analyses |
 | `Registry/` | Clinical slice definitions and development annotations |
@@ -21,7 +26,7 @@ Evaluation covers logistic regression, Random Forest, XGBoost and LightGBM, with
 | `Figures/attribute_free/` | Vector figures for robustness and construct validation |
 | `Documentation/` | Run instructions, parameters, metric definitions and manuscript output map |
 
-Start with the [run guide](Documentation/RUN_GUIDE.md). The [manuscript output map](Documentation/MANUSCRIPT_OUTPUT_MAP.csv) links tables and figures to their supporting files. See the [evaluation design](Documentation/REVIEW_STATUS.md) for the role of each analysis and the [attribute-free protocol](Documentation/ATTRIBUTE_FREE_CORRECTION.md) for the fixed-registry robustness comparison.
+The other directories document the initial workflow. Their table numbers, rule definitions and results can differ from R1. For the original source notebooks, see the [run guide](Documentation/RUN_GUIDE.md).
 
 ## Data access
 
@@ -29,7 +34,7 @@ Obtain the Kaggle source data from the [original dataset record](https://www.kag
 
 ## File verification
 
-`RELEASE_MANIFEST.csv` records file sizes and SHA-256 checksums. To check the files, run:
+`RELEASE_MANIFEST.csv` records file sizes and SHA-256 checksums. Run the integrity check in a clean checkout with Git line endings preserved, before creating any local outputs.
 
 ```bash
 python tools/verify_release.py

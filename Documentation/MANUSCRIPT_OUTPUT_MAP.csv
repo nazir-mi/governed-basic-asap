@@ -1,4 +1,5 @@
-manuscript_locator,analysis,archive_path,public_coverage
+initial_manuscript_locator,analysis,archive_path,public_coverage
+Revision 1,Revised analysis map,R1/OUTPUT_MAP.csv,Use this map for the revised study
 Table 3,Governance definitions,Documentation/GOVERNANCE_PARAMETERS.csv,Included
 Table 4,P1–P4 configuration definitions,Documentation/PROVENANCE_CONFIGURATIONS.csv,Included
 Table 5,13 common-comparison slices,Results/comparative/table_IX_top_slices_by_method_with_governance.csv,Included

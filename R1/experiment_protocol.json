@@ -1,0 +1,52 @@
+{
+  "status": "Retrospective grouped internal validation of rediscovery.",
+  "source": "Kaggle adult emergency encounters",
+  "models": [
+    "Logistic Regression",
+    "Random Forest",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "seed": 20261210,
+  "outer_folds": 5,
+  "inner_oof_folds": 3,
+  "inner_selection_fraction": 0.2,
+  "grouping": "Exact harmonised predictor profiles, shared outer folds across model families. Not patient identifiers.",
+  "candidate_space": "27 single indicators and 349 pairs from distinct fields. Clinical evidence is defined for 19 predicates.",
+  "numeric_cutoffs": "Fixed audit definitions, not treatment instructions; temperature converted from source Fahrenheit to Celsius. No outcome-derived thresholds outside outer training.",
+  "diagnostics": "Sum of log-loss lift, missed admission incidence lift at 0.50 and high-confidence error incidence lift using strict 0.20 and 0.80 cutoffs.",
+  "support": {
+    "discovery_fraction": 0.005,
+    "selection_fraction": 0.003,
+    "min_events": 10,
+    "require_both_outcome_classes": true
+  },
+  "persistence": "Positive composite excess error in inner-fit OOF and inner selection; at least one aligned adverse component with selection loss lift>0.02, recall gap<-0.03, FN incidence lift>0.02 or HCC lift>0.01.",
+  "ranking": {
+    "positive_harm_max_normalisation": 0.6,
+    "dual_generated_provenance": 0.3,
+    "support_max_normalisation": 0.1
+  },
+  "weight_intensity": "For each candidate K-set, positive harm is divided by the largest positive harm among the selected rules. Apply this selected-set normalisation identically during selection-data fitting and outer-training refitting; it is distinct from candidate-ranking normalisation.",
+  "dual_provenance": "Computed by independently applying clinical-reference membership and error-enrichment conditions to exactly canonical predicates; never copied from a global historical alias list.",
+  "repair_grid": {
+    "lambda": [
+      0,
+      0.5,
+      1,
+      2
+    ],
+    "K": [
+      3,
+      5
+    ],
+    "positive_members_only": true,
+    "weight_cap": 5
+  },
+  "selection": "Maximize mean sensitivity across the common five-rule shortlist. Require AUPRC loss at most 0.005 and Brier increase at most 0.010. Break ties by AUPRC then Brier, with ERM fallback.",
+  "matched_controls": "Same estimator seed for ERM and all repair configurations within a fold. Threshold selection and recalibration fitted inside training/selection data only.",
+  "primary_outputs": "Fold-contained discovery persistence on outer test; global and selected-slice AUPRC/Brier/sensitivity, and tail outcomes. Historical fixed-registry results from the same development cohort are descriptive only, not independent validation. No universal benefit requirement.",
+  "uncertainty": "Paired profile-cluster bootstrap of frozen outer predictions is conditional uncertainty; fold-specific end-to-end rediscovery captures partition variation, not prospective replication.",
+  "score_sensitivity": "Keep the original screen, require positive modified score, and compare top-five overlap under standardization and omission of each term.",
+  "concealed_experiment": "Conceal target identity/label from ranking code, while retaining observable component variables and all two-atom candidates. Thus this tests target-blind ranking, not removal of target features. Use matched ERM/repair seeds. Exact recovery is only meaningful when the target predicate is representable in the candidate space."
+}

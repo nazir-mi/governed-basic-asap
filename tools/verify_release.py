@@ -51,7 +51,7 @@ for p in files:
         for c in nb['cells']:
             if c.get('outputs') or c.get('execution_count') is not None or c.get('attachments'):
                 fail('Notebook contains outputs, execution counts or attachments: '+rel)
-    if rel.startswith(('Results/', 'Registry/')) and p.suffix == '.csv':
+    if rel.startswith(('Results/', 'Registry/', 'R1/Aggregates/')) and p.suffix == '.csv':
         rows = list(csv.DictReader(text.splitlines()))
         fields = set(rows[0]) if rows else set()
         if fields & FORBIDDEN_COLUMNS:

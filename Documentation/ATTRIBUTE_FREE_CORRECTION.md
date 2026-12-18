@@ -1,4 +1,6 @@
-# Attribute-free robustness protocol
+# Attribute-free robustness protocol (initial workflow)
+
+For the revised analyses and exhibit numbers, use the [R1 guide](../R1/README.md) and [output map](../R1/OUTPUT_MAP.csv). The material below describes the original workflow.
 
 `Results/attribute_free_corrected/` contains the fixed-registry robustness comparison used in Table 12 and Figure 8. Differences are BASiC/ASAP minus ERM between equal-weight means of five fold-level metrics. Figure 9 uses the separate concealed-clinical-rule construct summary.
 

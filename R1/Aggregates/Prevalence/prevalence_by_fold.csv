@@ -1,0 +1,101 @@
+model,fold,target,qualified,jaccard,principal,rules
+LightGBM,1,0.0,154,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | htn | chest_pain
+LightGBM,1,0.09754562617998741,194,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | hypoxia | unclassified AND vitals_missing_ge3
+LightGBM,1,0.15438958564851563,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+LightGBM,1,0.2,190,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | ckd AND spo2_missing | hypoxia
+LightGBM,1,0.4,63,0.6666666666666666,1,abdominal_pain | headache AND unclassified | chest_pain | abdominal_pain AND hr_missing | pneumonia
+LightGBM,2,0.0,156,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | htn | pneumonia | chest_pain
+LightGBM,2,0.09754562617998741,192,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+LightGBM,2,0.15438958564851563,193,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+LightGBM,2,0.2,186,0.25,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | ckd | ckd AND spo2_missing | htn
+LightGBM,2,0.4,63,0.6666666666666666,1,abdominal_pain | abdominal_pain AND hr_missing | headache AND unclassified | chest_pain | htn
+LightGBM,3,0.0,153,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | htn | pneumonia | chest_pain
+LightGBM,3,0.09754562617998741,191,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+LightGBM,3,0.15438958564851563,191,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | tachypnea
+LightGBM,3,0.2,191,0.25,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | ckd AND spo2_missing | htn
+LightGBM,3,0.4,52,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | chest_pain | headache AND unclassified | pneumonia
+LightGBM,4,0.0,143,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | htn | chest_pain
+LightGBM,4,0.09754562617998741,191,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | hypoxia | unclassified AND vitals_missing_ge3
+LightGBM,4,0.15438958564851563,191,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+LightGBM,4,0.2,191,0.25,1,abdominal_pain AND hr_missing | ckd | hypoxia | unclassified AND vitals_missing_ge3 | pneumonia
+LightGBM,4,0.4,54,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | chest_pain | pneumonia AND spo2_missing
+LightGBM,5,0.0,150,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | htn | chest_pain
+LightGBM,5,0.09754562617998741,193,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | hypoxia | unclassified AND vitals_missing_ge3
+LightGBM,5,0.15438958564851563,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+LightGBM,5,0.2,192,0.25,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | pneumonia | hypoxia
+LightGBM,5,0.4,64,0.6666666666666666,1,abdominal_pain | abdominal_pain AND hr_missing | chest_pain | headache AND unclassified | pneumonia
+Logistic Regression,1,0.0,174,1.0,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | abdominal_pain | pneumonia | htn
+Logistic Regression,1,0.09754562617998741,189,0.25,1,ckd | ckd AND spo2_missing | hypoxia | abdominal_pain AND hr_missing | htn
+Logistic Regression,1,0.15438958564851563,187,0.25,1,ckd | abdominal_pain AND hr_missing | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+Logistic Regression,1,0.2,183,0.25,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | ckd AND spo2_missing | hypoxia
+Logistic Regression,1,0.4,144,0.42857142857142855,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | hypothermia_celsius | headache AND temperature_missing
+Logistic Regression,2,0.0,172,1.0,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | abdominal_pain | htn | pneumonia
+Logistic Regression,2,0.09754562617998741,188,0.25,1,ckd | ckd AND spo2_missing | hypoxia | abdominal_pain AND hr_missing | htn
+Logistic Regression,2,0.15438958564851563,183,0.25,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | hypoxia | unclassified AND vitals_missing_ge3
+Logistic Regression,2,0.2,186,0.25,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | ckd | ckd AND spo2_missing | hypoxia
+Logistic Regression,2,0.4,143,0.42857142857142855,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | chest_pain | back_pain AND temperature_missing
+Logistic Regression,3,0.0,173,1.0,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | abdominal_pain | htn | pneumonia
+Logistic Regression,3,0.09754562617998741,188,0.25,1,ckd | ckd AND spo2_missing | hypoxia | abdominal_pain AND hr_missing | htn
+Logistic Regression,3,0.15438958564851563,184,0.25,1,ckd | abdominal_pain AND hr_missing | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+Logistic Regression,3,0.2,183,0.42857142857142855,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | ckd | ckd AND spo2_missing | htn
+Logistic Regression,3,0.4,142,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | chest_pain | pneumonia
+Logistic Regression,4,0.0,162,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | pneumonia | htn
+Logistic Regression,4,0.09754562617998741,189,0.25,1,ckd | ckd AND spo2_missing | hypoxia | abdominal_pain AND hr_missing | htn
+Logistic Regression,4,0.15438958564851563,182,0.25,1,ckd | abdominal_pain AND hr_missing | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+Logistic Regression,4,0.2,183,0.25,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | ckd AND spo2_missing | hypoxia
+Logistic Regression,4,0.4,138,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | pneumonia | tachycardia
+Logistic Regression,5,0.0,179,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | pneumonia | htn
+Logistic Regression,5,0.09754562617998741,188,0.25,1,ckd | ckd AND spo2_missing | hypoxia | abdominal_pain AND hr_missing | htn
+Logistic Regression,5,0.15438958564851563,187,0.25,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+Logistic Regression,5,0.2,183,0.25,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | ckd AND spo2_missing | hypoxia
+Logistic Regression,5,0.4,140,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | unclassified AND vitals_missing_ge3 | pneumonia | hypothermia_celsius
+Random Forest,1,0.0,155,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | tachypnea | pneumonia | htn
+Random Forest,1,0.09754562617998741,194,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,1,0.15438958564851563,193,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,1,0.2,193,0.42857142857142855,1,abdominal_pain AND hr_missing | tachypnea | abdominal_pain | hypoxia | unclassified AND vitals_missing_ge3
+Random Forest,1,0.4,69,0.42857142857142855,1,abdominal_pain | abdominal_pain AND hr_missing | tachypnea | hypothermia_celsius | tachycardia
+Random Forest,2,0.0,164,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | tachypnea | htn | pneumonia
+Random Forest,2,0.09754562617998741,199,0.1111111111111111,1,ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | abdominal_pain AND hr_missing | hypoxia
+Random Forest,2,0.15438958564851563,193,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,2,0.2,189,0.6666666666666666,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | tachypnea | htn | abdominal_pain
+Random Forest,2,0.4,77,0.42857142857142855,1,abdominal_pain | abdominal_pain AND hr_missing | tachypnea | hypothermia_celsius | tachycardia
+Random Forest,3,0.0,156,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | tachypnea | htn | pneumonia
+Random Forest,3,0.09754562617998741,197,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,3,0.15438958564851563,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,3,0.2,190,0.42857142857142855,1,abdominal_pain AND hr_missing | tachypnea | abdominal_pain | unclassified AND vitals_missing_ge3 | ckd
+Random Forest,3,0.4,62,0.42857142857142855,1,abdominal_pain | abdominal_pain AND hr_missing | tachypnea | tachycardia | chest_pain
+Random Forest,4,0.0,147,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | tachypnea | pneumonia | htn
+Random Forest,4,0.09754562617998741,193,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,4,0.15438958564851563,193,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,4,0.2,192,0.6666666666666666,1,abdominal_pain AND hr_missing | tachypnea | abdominal_pain | pneumonia | hypoxia
+Random Forest,4,0.4,65,0.42857142857142855,1,abdominal_pain | abdominal_pain AND hr_missing | tachycardia | pneumonia | hypothermia_celsius
+Random Forest,5,0.0,160,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | tachypnea | pneumonia | htn
+Random Forest,5,0.09754562617998741,193,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+Random Forest,5,0.15438958564851563,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+Random Forest,5,0.2,192,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | hypoxia | tachypnea | pneumonia
+Random Forest,5,0.4,76,0.42857142857142855,1,abdominal_pain | abdominal_pain AND hr_missing | tachypnea | hypothermia_celsius | abdominal_pain AND spo2_missing
+XGBoost,1,0.0,158,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | htn | chest_pain
+XGBoost,1,0.09754562617998741,193,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | hypoxia | unclassified AND vitals_missing_ge3
+XGBoost,1,0.15438958564851563,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,1,0.2,190,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | ckd AND spo2_missing | hypoxia
+XGBoost,1,0.4,69,0.6666666666666666,1,abdominal_pain | abdominal_pain AND hr_missing | headache AND unclassified | chest_pain | pneumonia
+XGBoost,2,0.0,154,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | htn | pneumonia | chest_pain
+XGBoost,2,0.09754562617998741,192,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,2,0.15438958564851563,193,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,2,0.2,185,0.25,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | ckd | ckd AND spo2_missing | htn
+XGBoost,2,0.4,67,0.6666666666666666,1,abdominal_pain | abdominal_pain AND hr_missing | chest_pain | headache AND unclassified | htn
+XGBoost,3,0.0,154,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | htn | pneumonia | chest_pain
+XGBoost,3,0.09754562617998741,191,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,3,0.15438958564851563,191,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | tachypnea
+XGBoost,3,0.2,190,0.1111111111111111,1,abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | ckd | ckd AND spo2_missing | tachypnea
+XGBoost,3,0.4,56,0.6666666666666666,1,abdominal_pain AND hr_missing | abdominal_pain | chest_pain | headache AND unclassified | pneumonia
+XGBoost,4,0.0,150,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | htn | chest_pain
+XGBoost,4,0.09754562617998741,191,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,4,0.15438958564851563,191,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,4,0.2,190,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | unclassified AND vitals_missing_ge3 | hypoxia | tachypnea
+XGBoost,4,0.4,59,0.6666666666666666,1,abdominal_pain | abdominal_pain AND hr_missing | chest_pain | pneumonia | headache AND unclassified
+XGBoost,5,0.0,156,1.0,1,abdominal_pain AND hr_missing | abdominal_pain | pneumonia | htn | chest_pain
+XGBoost,5,0.09754562617998741,192,0.1111111111111111,1,ckd | ckd AND spo2_missing | abdominal_pain AND hr_missing | hypoxia | unclassified AND vitals_missing_ge3
+XGBoost,5,0.15438958564851563,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | hypoxia | unclassified AND vitals_missing_ge3
+XGBoost,5,0.2,192,0.1111111111111111,1,abdominal_pain AND hr_missing | ckd | ckd AND spo2_missing | unclassified AND vitals_missing_ge3 | hypoxia
+XGBoost,5,0.4,61,0.6666666666666666,1,abdominal_pain | abdominal_pain AND hr_missing | chest_pain | headache AND unclassified | pneumonia

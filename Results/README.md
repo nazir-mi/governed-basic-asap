@@ -1,4 +1,6 @@
-# Aggregate results
+# Aggregate results (initial workflow)
+
+For the revised analyses and exhibit numbers, use the [R1 guide](../R1/README.md) and [output map](../R1/OUTPUT_MAP.csv). The material below describes the original workflow.
 
 Results are organized by analysis stage. Use the
 [manuscript output map](../Documentation/MANUSCRIPT_OUTPUT_MAP.csv) to locate

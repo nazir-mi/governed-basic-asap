@@ -1,0 +1,111 @@
+model,fold,rule,outer_n,outer_events,outer_harm,selected_for_repair
+Logistic Regression,1,abdominal_pain AND hr_missing,215.00000000,98.00000000,0.29344941,True
+Logistic Regression,1,unclassified AND vitals_missing_ge3,2776.00000000,1513.00000000,0.14430613,True
+Logistic Regression,1,abdominal_pain,662.00000000,264.00000000,0.19699227,True
+Logistic Regression,1,pneumonia,1336.00000000,697.00000000,0.13884894,True
+Logistic Regression,1,htn,17277.00000000,7815.00000000,0.09243544,True
+Logistic Regression,2,abdominal_pain AND hr_missing,235.00000000,123.00000000,0.37311953,True
+Logistic Regression,2,unclassified AND vitals_missing_ge3,2728.00000000,1550.00000000,0.17532825,True
+Logistic Regression,2,abdominal_pain,653.00000000,274.00000000,0.21572840,True
+Logistic Regression,3,abdominal_pain AND hr_missing,225.00000000,108.00000000,0.28023851,True
+Logistic Regression,3,unclassified AND vitals_missing_ge3,2783.00000000,1538.00000000,0.19730152,True
+Logistic Regression,3,abdominal_pain,664.00000000,268.00000000,0.19505738,True
+Logistic Regression,4,abdominal_pain AND hr_missing,212.00000000,121.00000000,0.30686208,True
+Logistic Regression,4,abdominal_pain,641.00000000,282.00000000,0.15400254,True
+Logistic Regression,4,unclassified AND vitals_missing_ge3,2811.00000000,1551.00000000,0.17598079,True
+Logistic Regression,4,pneumonia,1287.00000000,660.00000000,0.15612155,True
+Logistic Regression,4,htn,17634.00000000,7934.00000000,0.08303936,True
+Logistic Regression,5,abdominal_pain AND hr_missing,226.00000000,104.00000000,0.20132940,True
+Logistic Regression,5,abdominal_pain,672.00000000,250.00000000,0.13043007,True
+Logistic Regression,5,unclassified AND vitals_missing_ge3,2770.00000000,1511.00000000,0.16560163,True
+Logistic Regression,5,pneumonia,1270.00000000,642.00000000,0.10118687,True
+Logistic Regression,5,htn,17412.00000000,7893.00000000,0.08540273,True
+Logistic Regression,selection_frequency,abdominal_pain,,,,1.0
+Logistic Regression,selection_frequency,abdominal_pain AND hr_missing,,,,1.0
+Logistic Regression,selection_frequency,htn,,,,0.6
+Logistic Regression,selection_frequency,pneumonia,,,,0.6
+Logistic Regression,selection_frequency,unclassified AND vitals_missing_ge3,,,,1.0
+Random Forest,1,abdominal_pain AND hr_missing,215.00000000,98.00000000,0.21201556,True
+Random Forest,1,abdominal_pain,662.00000000,264.00000000,0.20621151,True
+Random Forest,1,tachypnea,860.00000000,468.00000000,0.14375124,True
+Random Forest,2,abdominal_pain AND hr_missing,235.00000000,123.00000000,0.28612725,True
+Random Forest,2,abdominal_pain,653.00000000,274.00000000,0.23188533,True
+Random Forest,2,tachypnea,865.00000000,439.00000000,0.11185678,True
+Random Forest,2,htn,17551.00000000,7999.00000000,0.08727154,True
+Random Forest,2,pneumonia,1298.00000000,679.00000000,0.17446283,True
+Random Forest,3,abdominal_pain AND hr_missing,225.00000000,108.00000000,0.20616457,True
+Random Forest,3,abdominal_pain,664.00000000,268.00000000,0.20634100,True
+Random Forest,3,tachypnea,851.00000000,447.00000000,0.11194984,True
+Random Forest,3,htn,17697.00000000,8031.00000000,0.07750487,True
+Random Forest,3,pneumonia,1317.00000000,703.00000000,0.10168689,True
+Random Forest,4,abdominal_pain AND hr_missing,212.00000000,121.00000000,0.22923499,True
+Random Forest,4,abdominal_pain,641.00000000,282.00000000,0.17359514,True
+Random Forest,4,tachypnea,910.00000000,485.00000000,0.14087501,True
+Random Forest,5,abdominal_pain AND hr_missing,226.00000000,104.00000000,0.15515607,True
+Random Forest,5,abdominal_pain,672.00000000,250.00000000,0.14177482,True
+Random Forest,5,tachypnea,875.00000000,467.00000000,0.12499211,True
+Random Forest,selection_frequency,abdominal_pain,,,,1.0
+Random Forest,selection_frequency,abdominal_pain AND hr_missing,,,,1.0
+Random Forest,selection_frequency,htn,,,,0.4
+Random Forest,selection_frequency,pneumonia,,,,0.4
+Random Forest,selection_frequency,tachypnea,,,,1.0
+XGBoost,1,abdominal_pain AND hr_missing,215.00000000,98.00000000,0.16110359,True
+XGBoost,1,abdominal_pain,662.00000000,264.00000000,0.13861133,True
+XGBoost,1,pneumonia,1336.00000000,697.00000000,0.09484300,True
+XGBoost,1,htn,17277.00000000,7815.00000000,0.08532079,True
+XGBoost,1,chest_pain,861.00000000,339.00000000,0.08563725,True
+XGBoost,2,abdominal_pain AND hr_missing,235.00000000,123.00000000,0.25591314,True
+XGBoost,2,abdominal_pain,653.00000000,274.00000000,0.18915615,True
+XGBoost,2,htn,17551.00000000,7999.00000000,0.08826867,True
+XGBoost,2,pneumonia,1298.00000000,679.00000000,0.16747862,True
+XGBoost,2,chest_pain,884.00000000,352.00000000,0.10135175,True
+XGBoost,3,abdominal_pain AND hr_missing,225.00000000,108.00000000,0.20233108,True
+XGBoost,3,abdominal_pain,664.00000000,268.00000000,0.18016606,True
+XGBoost,3,htn,17697.00000000,8031.00000000,0.08190452,True
+XGBoost,3,pneumonia,1317.00000000,703.00000000,0.09799310,True
+XGBoost,3,chest_pain,891.00000000,343.00000000,0.12795175,True
+XGBoost,4,abdominal_pain AND hr_missing,212.00000000,121.00000000,0.20394784,True
+XGBoost,4,abdominal_pain,641.00000000,282.00000000,0.13984569,True
+XGBoost,4,pneumonia,1287.00000000,660.00000000,0.11673274,True
+XGBoost,4,htn,17634.00000000,7934.00000000,0.07093231,True
+XGBoost,4,chest_pain,879.00000000,344.00000000,0.08933130,True
+XGBoost,5,abdominal_pain AND hr_missing,226.00000000,104.00000000,0.12004017,True
+XGBoost,5,abdominal_pain,672.00000000,250.00000000,0.09632304,True
+XGBoost,5,pneumonia,1270.00000000,642.00000000,0.11078647,True
+XGBoost,5,htn,17412.00000000,7893.00000000,0.07843791,True
+XGBoost,5,chest_pain,903.00000000,358.00000000,0.09239708,True
+XGBoost,selection_frequency,abdominal_pain,,,,1.0
+XGBoost,selection_frequency,abdominal_pain AND hr_missing,,,,1.0
+XGBoost,selection_frequency,chest_pain,,,,1.0
+XGBoost,selection_frequency,htn,,,,1.0
+XGBoost,selection_frequency,pneumonia,,,,1.0
+LightGBM,1,abdominal_pain AND hr_missing,215.00000000,98.00000000,0.15202239,True
+LightGBM,1,abdominal_pain,662.00000000,264.00000000,0.11177692,True
+LightGBM,1,pneumonia,1336.00000000,697.00000000,0.09290343,True
+LightGBM,1,htn,17277.00000000,7815.00000000,0.08573979,True
+LightGBM,1,chest_pain,861.00000000,339.00000000,0.08474753,True
+LightGBM,2,abdominal_pain AND hr_missing,235.00000000,123.00000000,0.24035425,True
+LightGBM,2,abdominal_pain,653.00000000,274.00000000,0.17870577,True
+LightGBM,2,htn,17551.00000000,7999.00000000,0.08706065,True
+LightGBM,2,pneumonia,1298.00000000,679.00000000,0.16377319,True
+LightGBM,2,chest_pain,884.00000000,352.00000000,0.10364500,True
+LightGBM,3,abdominal_pain AND hr_missing,225.00000000,108.00000000,0.18556285,True
+LightGBM,3,abdominal_pain,664.00000000,268.00000000,0.16398065,True
+LightGBM,3,htn,17697.00000000,8031.00000000,0.07956361,True
+LightGBM,3,pneumonia,1317.00000000,703.00000000,0.09257739,True
+LightGBM,3,chest_pain,891.00000000,343.00000000,0.13433866,True
+LightGBM,4,abdominal_pain AND hr_missing,212.00000000,121.00000000,0.21851342,True
+LightGBM,4,abdominal_pain,641.00000000,282.00000000,0.12719632,True
+LightGBM,4,pneumonia,1287.00000000,660.00000000,0.11222932,True
+LightGBM,4,htn,17634.00000000,7934.00000000,0.06816134,True
+LightGBM,4,chest_pain,879.00000000,344.00000000,0.08028088,True
+LightGBM,5,abdominal_pain AND hr_missing,226.00000000,104.00000000,0.13384585,True
+LightGBM,5,abdominal_pain,672.00000000,250.00000000,0.08676202,True
+LightGBM,5,pneumonia,1270.00000000,642.00000000,0.11003764,True
+LightGBM,5,htn,17412.00000000,7893.00000000,0.07584133,True
+LightGBM,5,chest_pain,903.00000000,358.00000000,0.08473290,True
+LightGBM,selection_frequency,abdominal_pain,,,,1.0
+LightGBM,selection_frequency,abdominal_pain AND hr_missing,,,,1.0
+LightGBM,selection_frequency,chest_pain,,,,1.0
+LightGBM,selection_frequency,htn,,,,1.0
+LightGBM,selection_frequency,pneumonia,,,,1.0

@@ -1,0 +1,261 @@
+model,fold,scenario,qualified_candidates,top5_rules,selected_count,outer_test_n,top5_jaccard_vs_primary,identical_top5_vs_primary
+Logistic Regression,1,primary,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,support_half,186,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; hypotension ; pneumonia,5,40864,0.666667,0
+Logistic Regression,1,support_double,140,unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,0.666667,0
+Logistic Regression,1,logloss_half,175,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,logloss_double,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,fn_half,175,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,fn_double,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,hcc_half,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,hcc_double,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,recall_gap_less_strict,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,recall_gap_more_strict,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,all_error_half,175,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,1,all_error_double,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40864,1.000000,1
+Logistic Regression,2,primary,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,support_half,186,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,support_double,140,unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,0.666667,0
+Logistic Regression,2,logloss_half,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,2,logloss_double,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,fn_half,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,2,fn_double,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,hcc_half,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,hcc_double,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,recall_gap_less_strict,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,recall_gap_more_strict,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,2,all_error_half,174,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,2,all_error_double,171,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,primary,173,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,support_half,190,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,support_double,140,abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn ; chest_pain,5,40846,0.666667,0
+Logistic Regression,3,logloss_half,174,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,3,logloss_double,173,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,fn_half,174,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,3,fn_double,172,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,hcc_half,173,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,hcc_double,173,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,recall_gap_less_strict,173,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,recall_gap_more_strict,173,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,3,all_error_half,174,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,3,all_error_double,171,abdominal_pain AND hr_missing ; unclassified AND vitals_missing_ge3 ; abdominal_pain ; htn ; pneumonia,5,40846,1.000000,1
+Logistic Regression,4,primary,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,support_half,174,abdominal_pain AND hr_missing ; abdominal_pain ; hypotension ; unclassified AND vitals_missing_ge3 ; pneumonia,5,40845,0.666667,0
+Logistic Regression,4,support_double,133,abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn ; chest_pain,5,40845,0.666667,0
+Logistic Regression,4,logloss_half,164,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,logloss_double,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,fn_half,164,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,fn_double,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,hcc_half,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,hcc_double,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,recall_gap_less_strict,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,recall_gap_more_strict,162,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,all_error_half,164,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,4,all_error_double,161,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40845,1.000000,1
+Logistic Regression,5,primary,179,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,support_half,195,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,support_double,142,abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn ; chest_pain,5,40846,0.666667,0
+Logistic Regression,5,logloss_half,180,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,logloss_double,179,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,fn_half,180,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,fn_double,178,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,hcc_half,179,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,hcc_double,179,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,recall_gap_less_strict,179,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,recall_gap_more_strict,179,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,all_error_half,180,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Logistic Regression,5,all_error_double,177,abdominal_pain AND hr_missing ; abdominal_pain ; unclassified AND vitals_missing_ge3 ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,1,primary,155,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,support_half,170,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,support_double,124,abdominal_pain ; tachypnea ; pneumonia ; htn ; chest_pain,5,40864,0.666667,0
+Random Forest,1,logloss_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; chest_pain,5,40864,0.666667,0
+Random Forest,1,logloss_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,fn_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,fn_double,155,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,hcc_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,hcc_double,155,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,recall_gap_less_strict,155,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,recall_gap_more_strict,154,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,1,all_error_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; chest_pain,5,40864,0.666667,0
+Random Forest,1,all_error_double,151,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40864,1.000000,1
+Random Forest,2,primary,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,support_half,180,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,support_double,132,abdominal_pain ; tachypnea ; pneumonia ; htn ; dm,5,40846,0.666667,0
+Random Forest,2,logloss_half,165,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,2,logloss_double,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,fn_half,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,fn_double,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,hcc_half,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,hcc_double,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,recall_gap_less_strict,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,recall_gap_more_strict,164,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,2,all_error_half,165,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,2,all_error_double,162,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,primary,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,support_half,173,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,support_double,125,abdominal_pain ; tachypnea ; pneumonia ; htn ; chest_pain,5,40846,0.666667,0
+Random Forest,3,logloss_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,logloss_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,fn_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,fn_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,hcc_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,hcc_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,recall_gap_less_strict,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,recall_gap_more_strict,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,all_error_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,3,all_error_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; htn ; pneumonia,5,40846,1.000000,1
+Random Forest,4,primary,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,support_half,159,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,support_double,120,abdominal_pain ; tachypnea ; pneumonia ; htn ; tachycardia,5,40845,0.666667,0
+Random Forest,4,logloss_half,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,logloss_double,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,fn_half,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,fn_double,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,hcc_half,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,hcc_double,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,recall_gap_less_strict,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,recall_gap_more_strict,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,all_error_half,147,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,4,all_error_double,145,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40845,1.000000,1
+Random Forest,5,primary,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,support_half,176,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,support_double,129,abdominal_pain ; tachypnea ; pneumonia ; htn ; chest_pain,5,40846,0.666667,0
+Random Forest,5,logloss_half,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,logloss_double,159,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,fn_half,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,fn_double,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,hcc_half,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,hcc_double,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,recall_gap_less_strict,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,recall_gap_more_strict,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,all_error_half,160,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+Random Forest,5,all_error_double,159,abdominal_pain AND hr_missing ; abdominal_pain ; tachypnea ; pneumonia ; htn,5,40846,1.000000,1
+XGBoost,1,primary,158,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,support_half,170,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,support_double,130,abdominal_pain ; pneumonia ; htn ; chest_pain ; dm,5,40864,0.666667,0
+XGBoost,1,logloss_half,159,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; chest_pain ; htn,5,40864,1.000000,1
+XGBoost,1,logloss_double,155,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,fn_half,158,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,fn_double,157,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,hcc_half,158,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,hcc_double,158,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,recall_gap_less_strict,158,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,recall_gap_more_strict,158,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,1,all_error_half,159,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; chest_pain ; htn,5,40864,1.000000,1
+XGBoost,1,all_error_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+XGBoost,2,primary,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,support_half,167,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,support_double,129,abdominal_pain ; htn ; pneumonia ; chest_pain ; dm,5,40846,0.666667,0
+XGBoost,2,logloss_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,2,logloss_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,fn_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,fn_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,hcc_half,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,hcc_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,recall_gap_less_strict,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,recall_gap_more_strict,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,2,all_error_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,2,all_error_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,primary,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,support_half,167,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,support_double,127,abdominal_pain ; pneumonia ; htn ; chest_pain ; dm,5,40846,0.666667,0
+XGBoost,3,logloss_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,3,logloss_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,fn_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,fn_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,hcc_half,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,hcc_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,recall_gap_less_strict,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,recall_gap_more_strict,154,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,3,all_error_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,3,all_error_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+XGBoost,4,primary,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,support_half,160,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,support_double,124,abdominal_pain ; pneumonia ; htn ; chest_pain ; dm,5,40845,0.666667,0
+XGBoost,4,logloss_half,152,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,logloss_double,149,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,fn_half,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,fn_double,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,hcc_half,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,hcc_double,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,recall_gap_less_strict,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,recall_gap_more_strict,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,all_error_half,152,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,4,all_error_double,149,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+XGBoost,5,primary,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,support_half,168,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,support_double,130,abdominal_pain ; pneumonia ; chest_pain ; htn ; pneumonia AND unclassified,5,40846,0.666667,0
+XGBoost,5,logloss_half,159,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; chest_pain ; htn,5,40846,1.000000,1
+XGBoost,5,logloss_double,155,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,fn_half,157,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,fn_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,hcc_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,hcc_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,recall_gap_less_strict,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,recall_gap_more_strict,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+XGBoost,5,all_error_half,159,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; chest_pain ; htn,5,40846,1.000000,1
+XGBoost,5,all_error_double,155,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,1,primary,154,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,support_half,166,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,support_double,125,abdominal_pain ; pneumonia ; htn ; chest_pain ; dm,5,40864,0.666667,0
+LightGBM,1,logloss_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,logloss_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,fn_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,fn_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,hcc_half,154,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,hcc_double,154,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,recall_gap_less_strict,154,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,recall_gap_more_strict,153,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,all_error_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,1,all_error_double,152,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40864,1.000000,1
+LightGBM,2,primary,156,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,support_half,168,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,support_double,130,abdominal_pain ; htn ; pneumonia ; chest_pain ; dm,5,40846,0.666667,0
+LightGBM,2,logloss_half,158,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,logloss_double,155,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,fn_half,157,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,fn_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,hcc_half,156,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,hcc_double,156,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,recall_gap_less_strict,156,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,recall_gap_more_strict,155,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,all_error_half,158,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,2,all_error_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,primary,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,support_half,165,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,support_double,125,abdominal_pain ; pneumonia ; htn ; chest_pain ; pneumonia AND unclassified,5,40846,0.666667,0
+LightGBM,3,logloss_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,3,logloss_double,151,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,fn_half,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,fn_double,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,hcc_half,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,hcc_double,151,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,recall_gap_less_strict,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,recall_gap_more_strict,153,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,3,all_error_half,155,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,3,all_error_double,149,abdominal_pain AND hr_missing ; abdominal_pain ; htn ; pneumonia ; chest_pain,5,40846,1.000000,1
+LightGBM,4,primary,143,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,support_half,153,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,support_double,118,abdominal_pain ; pneumonia ; htn ; chest_pain ; dm,5,40845,0.666667,0
+LightGBM,4,logloss_half,145,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,logloss_double,142,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,fn_half,145,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,fn_double,143,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,hcc_half,143,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,hcc_double,143,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,recall_gap_less_strict,143,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,recall_gap_more_strict,143,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,all_error_half,145,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,4,all_error_double,141,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40845,1.000000,1
+LightGBM,5,primary,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,support_half,163,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,support_double,123,abdominal_pain ; pneumonia ; htn ; chest_pain ; pneumonia AND unclassified,5,40846,0.666667,0
+LightGBM,5,logloss_half,153,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; chest_pain ; htn,5,40846,1.000000,1
+LightGBM,5,logloss_double,149,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,fn_half,151,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,fn_double,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,hcc_half,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,hcc_double,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,recall_gap_less_strict,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,recall_gap_more_strict,150,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1
+LightGBM,5,all_error_half,153,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; chest_pain ; htn,5,40846,1.000000,1
+LightGBM,5,all_error_double,149,abdominal_pain AND hr_missing ; abdominal_pain ; pneumonia ; htn ; chest_pain,5,40846,1.000000,1

@@ -1,4 +1,6 @@
-# Running the analyses
+# Running the analyses (initial workflow)
+
+For the revised analyses and exhibit numbers, use the [R1 guide](../R1/README.md) and [output map](../R1/OUTPUT_MAP.csv). The material below describes the original workflow.
 
 The repository contains stage-specific scripts and aggregate results. The fixed-registry attribute-free robustness comparison is in `Code/attribute_free/` and `Results/attribute_free_corrected/`. Each analysis requires the source data and local intermediates described below.
 

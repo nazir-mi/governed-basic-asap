@@ -1,4 +1,6 @@
-# Evaluation design
+# Evaluation design (initial workflow)
+
+For the revised analyses and exhibit numbers, use the [R1 guide](../R1/README.md) and [output map](../R1/OUTPUT_MAP.csv). The material below describes the original workflow.
 
 The analyses evaluate distinct questions: which slices are discovered, which pass governance checks, and whether targeted weighting improves held-out predictive performance.
 

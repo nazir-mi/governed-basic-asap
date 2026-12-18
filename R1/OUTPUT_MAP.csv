@@ -1,0 +1,16 @@
+Exhibit,Analysis,Path
+Table 3,Experiment design,README.md
+Tables 4 and 5,Governance and weighting,R1_Work/registry.py
+Tables 6 and 8 and Figure 2,Common discovery screen,Aggregates/Comparators/
+Table 9 and Figure 3,Guardrails and ranking sensitivity,Aggregates/Registry/grid.csv
+Table 9 and Figure 3,Eligibility counts,Aggregates/Registry/ablation.csv
+Table 10 and Figure 4,Full-cohort performance and intervals,Aggregates/Registry/
+Table 11,Locked holdouts,Aggregates/Locked/
+Tables 12 and 13,Grouped rediscovery and operating points,Aggregates/Nested/
+Section 4.6,Source ranking for transport,Aggregates/Transport/
+Tables 16 and 17 and Figure 7,NHAMCS validation,Aggregates/Transport/
+Table 18 and Figure 8 and Appendix A11,Fixed-registry robustness,Aggregates/Robust/
+Figure 9,Induced underrepresentation,Aggregates/Construct/
+Table 19,Screening cutoffs,Aggregates/Thresholds/
+Appendix A3,Diagnostic-tree check,R1_Work/tree_check.py
+Appendix A10,Admission prevalence sensitivity,Aggregates/Prevalence/

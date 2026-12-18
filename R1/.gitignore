@@ -1,0 +1,9 @@
+R1_Work/Registry/
+R1_Work/Robust/
+R1_Work/Prevalence/
+R1_Work/Locked/
+Experiments/
+__pycache__/
+R1_Work/Figures/
+*.npz
+*.pkl
