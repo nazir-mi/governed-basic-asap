@@ -14,3 +14,7 @@ Figure 9,Induced underrepresentation,Aggregates/Construct/
 Table 19,Screening cutoffs,Aggregates/Thresholds/
 Appendix A3,Diagnostic-tree check,R1_Work/tree_check.py
 Appendix A10,Admission prevalence sensitivity,Aggregates/Prevalence/
+Appendix A1,Source field selection and processing,Code/prepare_source.py
+Section 3.2,Source cohort and registry definitions,SOURCE.md
+Section 3.14,Analysis environment,requirements.txt
+Tables 16 and 17 and Figure 7,Paired NHAMCS intervals from frozen predictions,Code/nhamcs_intervals.py

@@ -247,7 +247,6 @@ def main():
     audit={"kaggle_rows":len(raw),"kaggle_events":int(y.sum()),"ripas_rows_observed":len(ripas_raw),"ripas_rows_stated_in_key":1637,
            "ripas_adult_rows":int(adult_mask.sum()),"ripas_all_events":int(yr.sum()),"ripas_adult_events":int(yr[adult_mask].sum()),
            "models":models,"features":FEATURES,"outer_folds":OUTER_FOLDS,"inner_folds":INNER_FOLDS,"seed":SEED,
-           "mhrec_committee":"Brunei MHREC COMM","mhrec_reference":"RC 2025-013","mhrec_year":2025,
            "elapsed_seconds":time.time()-start}
     (OUT/"analysis_manifest.json").write_text(json.dumps(audit,indent=2),encoding="utf-8")
     print(summary.to_string(index=False)); print(json.dumps(audit,indent=2),flush=True)

@@ -17,7 +17,7 @@ The clinical predicate for an unclassified presentation with three or more missi
 
 ## Local input requirements
 
-Place this directory as R1 beside basic_slice_prem. Use Python 3.12 and the scientific packages listed in the manuscript, with SciPy and threadpoolctl. The scripts use the project input layout and require locally generated source files. No encounter records are included.
+Use a separate Python 3.12 environment. From the repository root run `python -m pip install -r R1/requirements.txt`. The root requirements describe the initial workflow. Follow [Source cohort and field definitions](SOURCE.md) to generate the cleaned CSV before fitting. The revised scripts expect R1 beside basic_slice_prem. The scripts use the project input layout and require locally generated source files. No encounter records are included.
 
 - basic_slice_prem/Data/Raw requires triage_cleaned_working.csv and approved_slice_registry_FINAL.csv.
 - basic_slice_prem/Notebooks requires triage_train_diagnostics.csv, slice_membership.csv, df_with_diagnostics.csv, slice_harm.csv, nb8_asap_candidate_pool_with_ablations.csv and nb8_asap_constrained_weight_grid_summary.csv from the original workflow. Preserve source row order.
@@ -48,6 +48,14 @@ For the diagnostic-tree check, use the original development diagnostics in sourc
 ## Figures 3 and 4
 
 Run python R1_Work/figures34.py with ReportLab, pypdfium2, Pillow and Windows Arial fonts. In a clean copy it reads the five required aggregate CSVs in Aggregates/Registry/. A completed local registry run takes precedence. The reference top ten recur in 38 of 39 weight combinations. The minimum AUPRC is 0.5314 for ERM and 0.5729 for P3.
+
+## NHAMCS intervals
+
+From R1 run `python Code/nhamcs_intervals.py /private/path/predictions.csv`. The script starts from frozen probabilities, without refitting. Results in Experiments/NHAMCS can be compared with Aggregates/Transport/nhamcs_paired.csv and nhamcs_precision.csv. The initial external validation script in the root Code directory uses a different protocol.
+
+Use one row per encounter, arm and model. Include model (Logistic Regression, Random Forest, XGBoost or LightGBM), arm (ERM or BASiC_ASAP), source_row (visit key), profile_group (exact 15-predictor profile key), y (admission 1 or discharge 0) and probability (0 to 1). Use the same 12,598 visits and 12,364 profiles across arms. Keep the original profile keys to reproduce the random draws.
+
+The same sampled profile counts weight both arms. The first 500 draws estimate paired average precision differences and calibration intervals. Extending the sequence to 5,000 draws assesses interval stability for average precision. This routine does not derive the input predictions from the CDC file. The release supplies aggregate results, without encounter predictions or restricted site outputs.
 
 ## Reproducibility
 
