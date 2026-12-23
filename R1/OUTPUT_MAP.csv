@@ -10,7 +10,10 @@ Tables 12 and 13,Grouped rediscovery and operating points,Aggregates/Nested/
 Section 4.6,Source ranking for transport,Aggregates/Transport/
 Tables 16 and 17 and Figure 7,NHAMCS validation,Aggregates/Transport/
 Table 18 and Figure 8 and Appendix A11,Fixed-registry robustness,Aggregates/Robust/
-Figure 9,Induced underrepresentation,Aggregates/Construct/
+Figure 9 and Appendix A13,Validation ranks and paired test results,Aggregates/Construct/construct_matched.csv
+Figure 9 and Appendix A13,Reconstruct overlap in the fitting sample,Code/verify_figure9.py
+Appendix A12,Fixed registry definitions,R1_Work/locked.py
+Appendix A12,Checks of all 16 membership columns,Aggregates/Locked/membership_alignment_audit.csv
 Table 19,Screening cutoffs,Aggregates/Thresholds/
 Appendix A3,Diagnostic-tree check,R1_Work/tree_check.py
 Appendix A10,Admission prevalence sensitivity,Aggregates/Prevalence/

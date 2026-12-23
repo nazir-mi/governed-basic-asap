@@ -266,5 +266,7 @@ if __name__=='__main__':
     raw=pd.read_csv(DATA,low_memory=False)
     X=transport(raw)
     out=run_synthetic(raw,X,raw.y.to_numpy(int),profile_groups(X))
-    out.to_csv(Path(__file__).resolve().parents[1]/'Experiments/construct_matched.csv',index=False)
+    dest = Path(__file__).resolve().parents[1] / 'Experiments'
+    dest.mkdir(parents=True, exist_ok=True)
+    out.to_csv(dest / 'construct_matched.csv', index=False)
     print(out[out.arm=='Discovered_repair'].groupby('model')[['exact_recovered_top10','repair_success']].sum())

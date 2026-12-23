@@ -49,6 +49,18 @@ For the diagnostic-tree check, use the original development diagnostics in sourc
 
 Run python R1_Work/figures34.py with ReportLab, pypdfium2, Pillow and Windows Arial fonts. In a clean copy it reads the five required aggregate CSVs in Aggregates/Registry/. A completed local registry run takes precedence. The reference top ten recur in 38 of 39 weight combinations. The minimum AUPRC is 0.5314 for ERM and 0.5729 for P3.
 
+## Figure 9 and Appendices A12–A13
+
+For the 16 fixed definitions in Appendix A12, see the function `reconstruct_membership` in [locked.py](R1_Work/locked.py) and the [membership check](Aggregates/Locked/membership_alignment_audit.csv). The check includes the archived temperature flag. Fixed-registry selection excludes this flag before scaling.
+
+[Figure 9 results](Aggregates/Construct/construct_matched.csv) report the validation rank, the three selected rules and paired test metrics. The ranking includes the target rule without identifying it as the target. A rank of 1–3 allows direct selection. The fraction in each cell of Figure 9 counts retained target admissions matching at least one selected rule, divided by all retained target admissions. Multiple matches count once in this fraction. Repair success is evaluated on the held-out test set, independently of rank.
+
+To reproduce the fractions and check the success decisions against the archived results, run the following from the R1 directory with the ordered source file described in [SOURCE.md](SOURCE.md).
+
+    python -B Code/verify_figure9.py
+
+This reads the matched comparison results and reconstructs the fitting partitions and removals from the source data. It writes a local aggregate CSV in the ignored Local_Outputs directory. Keep small subgroup counts local. The check does not refit models. To repeat the fits, run Code/construct_matched.py with the recorded versions, seed 20260828 and three workers for XGBoost. A single-worker run can change an individual rank. Reruns write to Experiments/construct_matched.csv within R1.
+
 ## NHAMCS intervals
 
 From R1 run `python Code/nhamcs_intervals.py /private/path/predictions.csv`. The script starts from frozen probabilities, without refitting. Results in Experiments/NHAMCS can be compared with Aggregates/Transport/nhamcs_paired.csv and nhamcs_precision.csv. The initial external validation script in the root Code directory uses a different protocol.
